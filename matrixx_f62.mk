@@ -29,6 +29,10 @@ TARGET_SCREEN_WIDTH := 1080
 
 ## Inherit some common Matrixx stuff
 WITH_GMS := true
+WITH_GMS_AICORE := true
+WITH_GMS_COMMS_SUITE := true
+WITH_BCR := true
+TARGET_OPTIMIZED_DEXOPT := true
 $(call inherit-product, vendor/matrixx/config/common_full_phone.mk)
 
 ## Device identifier, this must come after all inclusions
